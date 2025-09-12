@@ -10,3 +10,7 @@ public class DevDB implements DB{
         return "Dev Data";
     }
 }
+
+//you can make it lossly coupled by using configration part changes in the application property and
+// also make the environment variable in  th run time enviroment make it configuration in the capital latter and make it loosly
+// coupled
